@@ -1,16 +1,24 @@
-## Hi there 👋
+# Greetings, I'm TerraForge36 🛠️
 
-<!--
-**TerraForge36/TerraForge36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who is never far from fountain pens
 
-Here are some ideas to get you started:
+> Hey there. Computer engineering student, TypeScript enjoyer. Loves baking. Speaks Catalan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Rust & Linux` · `Scala` · `Python & pandas` · `Swift` · `Go & Docker`
+
+### Things I'm into
+
+- databases
+- APIs
+- performance
+
+### A few things about me
+
+- 🌱 Learning Swedish and Catalan
+- 🗣️ Native Malay, fluent Slovak
+- 📍 Based in Seattle, United States
+
+### Away from the keyboard
+
+- Enjoys reading
+- Weekends are for side projects and long walks
